@@ -8,7 +8,7 @@
 
 - Course provider: Packt
 - Course or collection source: Level Up Linux
-- [Course URL:](https://subscription.packtpub.com/video/cloud-networking/9781806119295/p1#0)
+- [Course URL: https://subscription.packtpub.com/video/cloud-networking/9781806119295/p1#0](https://subscription.packtpub.com/video/cloud-networking/9781806119295/p1#0)
 
 ## Learning objectives
 
