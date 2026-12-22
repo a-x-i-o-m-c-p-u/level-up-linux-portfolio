@@ -1,14 +1,14 @@
-# Course: [Course title]
+# Course: Linux Essentials
 
-> - **Status:** Not started / In progress / Complete
-> - **Start date:** [YYYY-MM-DD or not started]
-> - **Completion date:** [YYYY-MM-DD or not complete]
+> - **Status:** In Progress
+> - **Start date:** 12/22/2026
+> - **Completion date:** Not Completed 
 
 ## Source and provider
 
-- Course provider:
-- Course or collection source:
-- Course URL:
+- Course provider: Packt
+- Course or collection source: Level Up Linux
+- [Course URL:](https://subscription.packtpub.com/video/cloud-networking/9781806119295/p1#0)
 
 ## Learning objectives
 
@@ -16,13 +16,21 @@
 
 ## Topics covered
 
-- [Topic]
-
+- Working with Shell - I
+- Linux Core Conecpts
+- Package Management
+- Working with Shell - II
+- Networking
+- Security and File Permissions
+- Service Management with SYSTEMD
+- Storage in Linux
+- The Client Demonstration
+- 
 ## Key concepts in my own words
 
 ### [Concept]
 
-Explain the concept clearly and define terminology. Distinguish what the course states from my own interpretation or experience.
+- 
 
 ## Practical exercises
 
@@ -40,7 +48,7 @@ Link completed experiments to [practical labs](../practical-labs/README.md).
 
 ## Further learning
 
-- [Question, topic, or resource to explore]
+- Getting started with Arch - From the ground up
 
 ## Related notes
 
