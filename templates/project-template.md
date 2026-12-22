@@ -1,7 +1,7 @@
 # Project: [Project name]
 
-> **Status:** Planned / In progress / Complete  
-> **Started:** [YYYY-MM-DD]
+> - **Status:** Planned / In progress / Complete
+> - **Started:** [YYYY-MM-DD]
 
 ## Project overview
 

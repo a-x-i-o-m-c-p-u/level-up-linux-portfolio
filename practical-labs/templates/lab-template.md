@@ -1,7 +1,7 @@
 # Lab: [Title]
 
-> **Status:** Planned / In progress / Complete  
-> **Date:** [YYYY-MM-DD]
+> - **Status:** Planned / In progress / Complete
+> - **Date:** [YYYY-MM-DD]
 
 ## Objective
 

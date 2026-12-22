@@ -1,8 +1,8 @@
 # Course: [Course title]
 
-> **Status:** Not started / In progress / Complete  
-> **Start date:** [YYYY-MM-DD or not started]  
-> **Completion date:** [YYYY-MM-DD or not complete]
+> - **Status:** Not started / In progress / Complete
+> - **Start date:** [YYYY-MM-DD or not started]
+> - **Completion date:** [YYYY-MM-DD or not complete]
 
 ## Source and provider
 
