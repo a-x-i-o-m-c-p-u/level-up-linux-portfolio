@@ -6,4 +6,4 @@ Start a course record with the [course template](../templates/course-template.md
 
 | Course | Provider | Status | Notes |
 | --- | --- | --- | --- |
-| _Add a course when ready._ | — | Not started | — |
+| [Linux Essentials](Linux%20Essentials:%20Hands-On%20Course%20with%20Labs.md) | Packt | In Progress | [Notes](../notes/linux/Linux-Essentials-notes.md) |

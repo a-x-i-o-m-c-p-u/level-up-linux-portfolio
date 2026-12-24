@@ -1,39 +1,80 @@
-# Basic Linux Commands;
+# Linux Essentials Notes
 
-mkdir = create new directory, specify -p for multiple, and use this format for creating multiple directories embedded inside one, mkdir -p africa{hello,goodbye} 
+## Basic Linux Commands
 
-cat = concatenate, prints the contents of a text file on the screen, we can add data to a file using cat, using cat > followed by the filename, next the prompt will wait for user input, Ctrl d to exit
+### Directory and file operations
 
-cd .. changes up directory 
+| Command | Purpose |
+| --- | --- |
+| `mkdir directory-name` | Creates a directory. |
+| `mkdir -p parent/child` | Creates a directory and any missing parent directories. |
+| `cd ..` | Moves up one directory. |
+| `touch file-name` | Creates a new empty file or updates an existing file's timestamp. |
+| `ls` | Lists directory contents. |
+| `ls -l` | Lists contents with additional details. |
+| `ls -a` | Includes hidden files in the listing. |
 
+Create multiple directories with brace expansion:
 
-touch = Command used to create new files, e.g. touch country.txt to create the country.txt file
+```bash
+mkdir -p africa{hello,goodbye}
+```
 
-ls = list, with -l does long list, with extra detail, -a shows hidden files, 
+### Reading and writing files
 
-### Pagers:
+The `cat` command concatenates and prints file contents. It can also write text entered in the terminal to a file:
 
-more = space - scrolls down the display, enter= scrolls one line at a time, b = scrolls the display backwards / = search text
+```bash
+cat filename
+cat > filename
+```
 
-less = up arrow - scrolls the display one line, down arrow - scrolls down the display one line, / = search
+After starting `cat > filename`, type the file content and press `Ctrl+D` to save and exit.
 
-q = exit
+### Pagers
 
+Use `more` or `less` to navigate through long text output.
 
-# Linux Operating System Core Concepts
+| Key | Action |
+| --- | --- |
+| `Space` | Scroll down one page. |
+| `Enter` | Scroll down one line. |
+| `Up Arrow` | Scroll up one line. |
+| `Down Arrow` | Scroll down one line. |
+| `b` | Scroll backward (`more`). |
+| `/` | Search forward for text. |
+| `q` | Exit the pager. |
 
-## The linux Kernal
+## Linux Operating System Core Concepts
 
-The major component of an operating system, it communicates between hardware and software. Can be thought of as a librarian in the library, keep track of all the books borrowed, and makes sure that all the resources are returned, so that they are available for the next student(application processes). The kernal is responsible for 4 major things:
+### The Linux kernel
 
-- Memory Management
-- Process Management
-- Device Drivers
-- System Calls and Security
+The kernel is the major component of an operating system. It communicates between hardware and software.
 
-The linux kernal is monolithic, it carries several operations by itself, and is modular, so can expand it's capability through additional kernal modules.
+A useful analogy is a librarian who keeps track of borrowed books and ensures that resources are returned and available for the next student or application process.
 
-Naming works with first number is kernel version, next is major, then minor, then patch release, then distro.
+The kernel is responsible for four major areas:
+
+- Memory management
+- Process management
+- Device drivers
+- System calls and security
+
+The Linux kernel is monolithic because it carries out many operating system operations itself. It is also modular, so it can extend its capabilities through kernel modules.
+
+#### Kernel version naming
+
+Kernel version names are arranged as:
+
+```text
+kernel version . major . minor . patch release . distribution
+```
+
+### Kernel space and user space
+
+### Working with hardware
+
+### Linux boot sequence
 
 ## Kernel Space and User Space
 
