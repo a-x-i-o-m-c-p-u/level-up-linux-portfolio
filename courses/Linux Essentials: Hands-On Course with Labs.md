@@ -1,8 +1,8 @@
 # Course: Linux Essentials
 
 > - **Status:** In Progress
-> - **Start date:** 12/22/2026
-> - **Completion date:** Not Completed 
+> - **Start date:** December 22, 2026
+> - **Completion date:** Not completed
 
 ## Source and provider
 
@@ -22,10 +22,10 @@
 - Working with Shell - II
 - Networking
 - Security and File Permissions
-- Service Management with SYSTEMD
+- Service Management with systemd
 - Storage in Linux
 - The Client Demonstration
-- 
+
 ## Key concepts in my own words
 
 ### [Concept]
@@ -52,4 +52,4 @@ Link completed experiments to [practical labs](../practical-labs/README.md).
 
 ## Related notes
 
-- [Topic notes](...notes/linux/Linux-Essentials-notes.md)
+- [Linux Essentials notes](../notes/linux/Linux-Essentials-notes.md)
