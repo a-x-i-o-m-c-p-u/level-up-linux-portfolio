@@ -52,4 +52,4 @@ Link completed experiments to [practical labs](../practical-labs/README.md).
 
 ## Related notes
 
-- [Topic notes](../notes/README.md)
+- [Topic notes](notes/linux/Linux-Essentials-notes.md)
