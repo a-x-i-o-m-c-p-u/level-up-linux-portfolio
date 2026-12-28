@@ -12,12 +12,12 @@
 
 ## Learning objectives
 
-- [What I aim to understand or be able to do]
+Not documented yet.
 
 ## Topics covered
 
 - Working with Shell - I
-- Linux Core Conecpts
+- Linux Core Concepts
 - Package Management
 - Working with Shell - II
 - Networking
@@ -28,23 +28,21 @@
 
 ## Key concepts in my own words
 
-### [Concept]
-
-- 
+No concepts documented yet.
 
 ## Practical exercises
 
-- [Exercise and status]
+No exercises documented yet.
 
 Link completed experiments to [practical labs](../practical-labs/README.md).
 
 ## Challenges encountered
 
-- [Challenge, what I tried, and what helped]
+No challenges documented yet.
 
 ## Important takeaways
 
-- [What I learned and why it matters]
+No takeaways documented yet.
 
 ## Further learning
 
